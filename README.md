@@ -15,4 +15,8 @@ A simple Python CLI calculator for basic arithmetic operations
 1. Open Python IDE (e.g., **Pydroid 3** on mobile)
 2. Run the file `calculator.py`
 3. Follow on-screen instructions:
-   - Enter operation number (1-
+   - Enter operation number (1-4)
+   - Enter first and second number
+4. Program will print the result
+
+## Example
